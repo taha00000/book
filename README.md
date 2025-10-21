@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
   # BookForMe Website Design
 
@@ -9,3 +10,6 @@
 
   Run `npm run dev` to start the development server.
   
+=======
+# book
+>>>>>>> 2ae69e18449eb56e3274018e6e35887724ac9726
